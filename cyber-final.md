@@ -496,7 +496,7 @@ style: |
 
 <p></p>
 
-<div style="margin-top:1.4em">
+<!--<div style="margin-top:1.4em">
   <span class="tag">Cidadania Digital</span>
   <span class="tag green"><i>Fake-News</i></span>
   <span class="tag pink">Redes Sociais</span>
@@ -506,7 +506,7 @@ style: |
 
 <br>
 
-<div class="subtitle">Apresentação + Jogo Digital Interativo</div>
+<div class="subtitle">Apresentação + Jogo Digital Interativo</div>-->
 
 ---
 
@@ -520,7 +520,7 @@ style: |
 
 ---
 
-## Curso
+## Ideia inicial
 
 - Discentes do curso de Tecnologia em Analise e Desenvolvimento de Sistemas do IFCE Campus Itapipoca.
 
