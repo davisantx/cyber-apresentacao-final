@@ -520,21 +520,17 @@ style: |
 
 ---
 
-## Ideia inicial
+## Porquê Fake-news e desinformação?
 
-- Discentes do curso de Tecnologia em Analise e Desenvolvimento de Sistemas do IFCE Campus Itapipoca.
+<p style="font-size: 25px !important"> O Digital Inteliggence Framework (DK Framework) do Institute of Electrical and Electronics Engineers (IEEE), elenca 8 competências para Cidadania Digital, uma delas é: </p>
 
-<br>
-
-## Projeto
-
-- Bytes para Cidadania: Projeto que engloba 4 ações de extensão visando a **promoção da Cidadania Digital nas escolas**.
+- **Letramento midiático e informacional: possuir meios de encontrar, organizar, avaliar e analisar as informações e conteúdos de mídias consumidos, exercendo postura crítica diante deles**.
 
 <br>
 
-## Nossa ação
+## Ideia central
 
-- Ação de extensão Cyber: Trabalha o assunto de **<i>Fake-news</i> e desinformação** nas escolas. 
+A ideia central da nossa apresentação é promover o Letramento midiático informacional por meio do combate a desinformação, promovendo, por fim, a Cidadania Digital ao público jovem das escolas de Itapipoca-CE.
 
 ---
 
@@ -548,39 +544,11 @@ style: |
 
 ---
 
-## O que é?
+## Proposta
 
-- Cidadania Digital pode ser entendido como a capacidade de um indivíduo de participar da sociedade por meio de recursos online, abrangendo tanto o acesso aos dispositivos e meios necessários quanto às habilidades sociocomportamentais requeridas (SILVEIRA, 2010).
-
-<br>
-
-### Para além do domínio dos recursos tecnológicos:
-
-- A Cidadania Digital não depende apenas do acesso e do domínio tecnológico, mas também da compreensão dos mecanismos, algoritmos e formas de interação existentes no ciberespaço.
+Um jogo interativo digital simples e didático onde os alunos avaliaram cada situação e tentariam, a partir dos conhecimentos em fake-news e desinformação, escolher a opção mais adequada no contexto do letramento midiático e informacional.
 
 ---
-
-## Inteligência digital
-
-<p style="font-size: 25px !important"> O Digital Inteliggence Framework (DK Framework) do Institute of Electrical and Electronics Engineers (IEEE), elenca 8 competências para Cidadania Digital: </p>
-
-- Identidade do cidadão;
-- Equilíbrio no uso da tecnologia;
-- Gestão de riscos cibernéticos comportamentais;
-- Gestão de segurança cibernética pessoal;
-- Empatia digital;
-- Gestão de pegada digital;
-- Gestão de privacidade;
-- **Letramento midiático e informacional: possuir meios de encontrar, organizar, avaliar e analisar as informações e conteúdos de mídias consumidos, exercendo postura crítica diante deles**.
-
----
-
-## Conclusão
-
-Cidadania Digital pode ser entendida como a capacidade de usar a tecnologia e as mídias digitais de forma **segura**, **responsável** e **ética**.
-
----
-
 <!-- _class: divider -->
 
 <div class="label">03 — Produtos gerados</div>
@@ -589,6 +557,43 @@ Cidadania Digital pode ser entendida como a capacidade de usar a tecnologia e as
 
 <p style="max-width:520px;color:#A09EC0;margin-top:0.4em"></p>
 
+---
+
+## Tópicos centrais abordados no slide elaborado
+
+- O que é Cidadania Digital?
+- Fake-news e desinformação
+- Como identificar informações falsas
+
+---
+
+## Jogo Cyber e seu processo de desenvolvimento
+
+<table class="cols">
+<tr>
+<td width="50%">
+
+Processo de desenvolvimento:
+
+- Inicialmente, membros da equipe propuseram características do jogo e possíveis enredos.
+- Selecionamos 3 dos enredos propostos.
+- Utilizamos IA para desenvolver o jogo conforme as especificações pensadas.
+
+<br>
+
+</td>
+<td width="50%">
+
+Detalhes sobre o uso de IA:
+
+- Ferramenta de agente de IA: Antigravity CLI
+- Principais modelos utilizados:
+  - Gemini 3.8 flash
+  - Gemini 4 argon
+
+</td>
+</tr>
+</table>
 
 ---
 
