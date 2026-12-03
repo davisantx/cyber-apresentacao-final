@@ -548,6 +548,13 @@ A ideia central da nossa apresentação é promover o Letramento midiático info
 
 Um jogo interativo digital simples e didático onde os alunos avaliaram cada situação e tentariam, a partir dos conhecimentos em fake-news e desinformação, escolher a opção mais adequada no contexto do letramento midiático e informacional.
 
+## Características
+
+- Estilo RPG
+- Separado em capítulos
+- Cada capitúlo um enredo diferente;
+- Escolhas devem ser feitas ao longo da história com base nos conhecimentos obtidos e reforçados na ação.
+
 ---
 <!-- _class: divider -->
 
@@ -559,11 +566,29 @@ Um jogo interativo digital simples e didático onde os alunos avaliaram cada sit
 
 ---
 
+
 ## Tópicos centrais abordados no slide elaborado
+
+<table class="cols">
+<tr>
+<td width="40%">
 
 - O que é Cidadania Digital?
 - Fake-news e desinformação
 - Como identificar informações falsas
+
+<br>
+
+</td>
+<td width="60%">
+
+<img src="assets/slide-cyber.png">
+
+</td>
+</tr>
+</table>
+
+
 
 ---
 
@@ -597,6 +622,10 @@ Detalhes sobre o uso de IA:
 
 ---
 
+<img src="assets/jogo-cyber.png"> </img>
+
+---
+
 <!-- _class: divider -->
 
 <div class="label">04 — Execuções nas escolas</div>
@@ -609,6 +638,13 @@ Detalhes sobre o uso de IA:
 ---
 
 ## CEJA Padre Luiz Gonzaga Xavier de Lima
+
+
+
+
+<table class="cols">
+<tr>
+<td width="60%">
 
 - Ação realizada na data: 04/11/2026.
 - Iniciou às 18:30 e terminou às 19:40.
@@ -623,9 +659,29 @@ Apresentaram:
 
 - Todos os membros da equipe.
 
+<br>
+
+</td>
+<td width="40%">
+
+<img src="assets/ceja-01.jpeg"> </img>
+
+</td>
+</tr>
+</table>
+
+
+<br>
+
+
+
 ---
 
 ## CEITEC Itapipoca
+
+<table class="cols">
+<tr>
+<td width="60%">
 
 - Ação realizada na data: 10/11/2026.
 - Iniciou às 07:45 e terminou às 8:30.
@@ -633,7 +689,9 @@ Apresentaram:
 - Público atento e extremamemente partipativo.
 - Slides + 3 capítulos do jogo.
 
+
 <br>
+
 
 Apresentaram:
 
@@ -641,9 +699,29 @@ Apresentaram:
 - Pedro Ryan
 - Lucas Vinicius
 
+<br>
+
+</td>
+<td width="40%">
+
+<img src="assets/ceitec-02.jpeg"> </img>
+
+</td>
+</tr>
+</table>
+
+
+<br>
+
+
+
 ---
 
 ## Francisca de Moraes
+
+<table class="cols">
+<tr>
+<td width="60%">
 
 - Ação realizada na data: 10/11/2026.
 - Iniciou às 15:45 e terminou às 16:35.
@@ -659,9 +737,26 @@ Apresentaram:
 - Pedro Ryan
 - Lucas Vinicius
 
+<br>
+
+</td>
+<td width="40%">
+
+<img src="assets/fran-moraes-01.jpeg"> </img>
+
+</td>
+</tr>
+</table>
+
+
+
 ---
 
 ## EEM Anastácio Alves Braga
+
+<table class="cols">
+<tr>
+<td width="60%">
 
 - Ação realizada na data: 12/11/2026.
 - Iniciou às 13:40 e terminou às 14:20.
@@ -677,6 +772,18 @@ Apresentaram:
 - Pedro Antônio
 - Lucas Vinicius
 
+<br>
+
+</td>
+<td width="40%">
+
+<img src="assets/anastacio-01.jpeg"> </img>
+
+</td>
+</tr>
+</table>
+
+
 ---
 
 <!-- _class: divider -->
@@ -690,6 +797,24 @@ Apresentaram:
 
 ---
 
+## Metodologia esperada
+
+<br> <br>
+
+<img src="assets/t.svg"> </img>
+
+---
+
+<img src="assets/cortisol-level.webp" style="width:100%"></img>
+
+---
+
+
+<img src="assets/a.svg" style="height: 60vh; width: 100%; object-fit: contain; display: block;"> </img>
+
+---
+
+
 <!-- _class: divider -->
 
 <div class="label">06 — Contribuições do projeto</div>
@@ -698,375 +823,17 @@ Apresentaram:
 
 <p style="max-width:520px;color:#A09EC0;margin-top:0.4em"></p>
 
-
-
 ---
 
-<img style="margin: auto;" src="./assets/cha-anuncio.jpeg" height="100%">
-<img src="./assets/cara-assustada.jpeg" height="100%">
-
----
-
-## O fenômeno das <i>Fake News</i>
-
-
-<table class="cols">
-<tr>
-<td width="40%">
-
-- Informações falsas apresentadas como verdadeiras.
-- Conteúdos que imitam notícias e fontes confiáveis.
-- Disseminação acelerada pelas redes sociais.
-- Compartilhamentos sem verificação dos fatos.
-
-<br>
-
-</td>
-<td width="60%">
-
-<img src="./assets/fake-news-celular.jpeg" style="width:100%;object-fit:cover;border-radius:12px;">
-
-</td>
-</tr>
-</table>
-
-
----
-
-## Desordem informacional
-
-
-<table class="cols">
-<tr>
-<td width="50%">
-
-- Excesso de informações circulando no ambiente digital.
-- Conteúdos falsos, manipulados ou descontextualizados.
-- Diferentes níveis de intenção e propósito.
-- Classificação proposta por Wardle e Derakhshan (2017).
-
-<br>
-
-</td>
-<td width="50%">
-
-<img src="./assets/desinformation.jpeg" style="width:100%;object-fit:cover;border-radius:12px;">
-
-</td>
-</tr>
-</table>
-
-
----
-
-## IA Generativa e Fake News
-
-<table class="cols">
-<tr>
-<td width="45%">
-
-- Uso de IA para manipular rostos e vozes (Deepfake).
-- Simulação de recomendações de pessoas famosas.
-- Produtos milagrosos e promessas de cura.
-- Uso indevido da imagem de profissionais para gerar confiança.
-- Golpes financeiros e riscos à saúde.
-
-<br>
-
-</td>
-<td width="55%">
-
-<img src="./assets/drauzio.jpeg" style="width:100%;object-fit:cover;height:400px;border-radius:12px;">
-    
-<p class="caption">
-  Captura utilizada pelo Estadão Verifica em uma checagem de outro vídeo falso envolvendo Drauzio Varella. A imagem mostra a alegação falsa de cura do diabetes.
-</p>
-
-</td>
-</tr>
-</table>
-
----
-
-## Combate às Fake News e cidadania digital
-
-<table class="cols">
-<tr>
-<td width="50%">
-
-- Verificar a fonte e a autoria da informação.
-- Comparar a notícia com outros veículos confiáveis.
-- Conferir datas, imagens e contexto.
-- Desconfiar de promessas exageradas e conteúdos sensacionalistas.
-- Evitar compartilhar informações sem confirmação.
-- Desenvolver pensamento crítico e responsabilidade digital.
-
-<br>
-
-</td>
-<td width="50%">
-
-<img src="./assets/fake-lupa.jpeg" style="width:100%;object-fit:cover;height:520px;border-radius:12px;">
-
-</td>
-</tr>
-</table>
-
----
-
-## Pergunta:
-
-Se uma informação parece verdadeira, tem milhares de curtidas e foi compartilhada por pessoas em quem confiamos, isso significa que podemos acreditar nela?
-
----
-
-<!-- _class: divider -->
-
-<div class="label">02 — Conteúdo</div>
-
-## Identificar informações falsas
-
-<p style="max-width:520px;color:#A09EC0;margin-top:0.4em"></p>
-
----
-
-## Como identificar e investigar?
-
-<table class="cols">
-<tr>
-<td width="50%">
-
-### Hierarquia de fontes
-  - Priorizar fontes originais e oficiais.
-  - Conferir a origem da informação.
-  - Exemplos: editais, comunicados e portais oficiais.
-
-
-<br>
-
-</td>
-<td width="50%">
-
-### Leitura lateral
-- Sair da publicação suspeita.
-- Pesquisar em outras fontes.
-- Comparar informações antes de acreditar.
-- Sinais de alerta (Red Flags)
-- Links suspeitos.
-- Ausência de datas ou comprovações.
-- Apelos como "compartilhe agora!".
-
-</td>
-</tr>
-</table>
-
----
-
-## Combate e prevenção
-
-<table class="cols">
-<tr>
-<td width="50%">
-
-### Debunking — Corrigir
-- Desmentir informações falsas com evidências.
-- Apresentar o fato correto.
-- Explicar o erro e indicar fontes confiáveis.
-
-
-<br>
-
-</td>
-<td width="50%">
-
-### Prebunking — Prevenir
-- Reconhecer estratégias de manipulação.
-- Desenvolver pensamento crítico.
-- Criar o hábito de verificar informações.
-
-</td>
-</tr>
-</table>
-
-
-<!-- _class: divider
-
-<div class="label">02 — Conteúdo</div>
-
-## Porquê
-## acreditamos em fake-news?
-
-<p style="max-width:520px;color:#A09EC0;margin-top:0.4em"></p>
-
----
-
-<table class="cols">
-<tr>
-<td width="50%">
-
-## Psicologia Cognitiva e Social da Desinformação
-
-- Emoções e tomada de decisões.
-- Influência social no compartilhamento de informações.
-
-<br>
-
-</td>
-<td width="50%">
-
-## Sistema 1 e Sistema 2
-
-- Daniel Kahneman — Dois sistemas de pensamento
-- Sistema 1: rápido, automático e impulsivo.
-- Sistema 2: lento, analítico e racional.
-- Fake news exploram reações imediatas.
-- Compartilhamento sem verificação.
-- Exemplo: mensagem falsa sobre o bloqueio do WhatsApp.
-
-</td>
-</tr>
-</table>
-
----
-
-<table class="cols">
-<tr>
-<td width="50%">
-
-## Sequestro Emocional
-
-- Uso de emoções para influenciar decisões.
-- Medo, ansiedade e urgência.
-- Redução da capacidade de análise.
-- Reações impulsivas diante de situações de pressão.
-- Exemplo: falso pedido de dinheiro após suposto acidente.
-
-</td>
-<td width="50%">
-
-## Psicologia Social do Boato
-
-- Três processos de transformação dos boatos:
-- Nivelamento: perda de detalhes.
-- Acentuação: exagero de informações.
-- Assimilação: adaptação às crenças pessoais.
-
-</td>
-</tr>
-</table>
-
---- -->
-
-<!-- _class: divider
-
-<div class="label">02 — Conteúdo</div>
-
-## Saúde digital
-
-<p style="max-width:520px;color:#A09EC0;margin-top:0.4em"></p>
-
----
-
-<table class="cols">
-<tr>
-<td width="50%">
-
-## Equilíbrio no uso da tecnologia
-
-- Gerenciar o tempo de tela e o consumo de informações.
-- Utilizar a tecnologia de maneira consciente e saudável.
-
-<br>
-
-</td>
-<td width="50%">
-
-## Doomscrolling
-
-- Consumo compulsivo de notícias e conteúdos motivado pela ansiedade.
-- Pode aumentar o estresse, prejudicar o sono e comprometer a atenção e a memória.
-
-</td>
-</tr>
-</table>
-
-## Autocuidado e colaboração
-
-- Reconhecer os próprios limites no ambiente digital.
-- Equilibrar participação online, descanso e responsabilidades compartilhadas.
-
-
---- -->
-
-<!-- _class: divider
-
-<div class="label">02 — Conteúdo</div>
-
-## Golpes Virtuais
-
-<p style="max-width:520px;color:#A09EC0;margin-top:0.4em"></p>
-
----
-
-<table class="cols">
-<tr>
-<td width="50%">
-
-## O que são golpes virtuais?
-- Fraudes no ambiente digital;
-- Manipulação e engano;
-- Roubo de dados e dinheiro.
-
-<br>
-
-</td>
-<td width="50%">
-
-## Relação entre Fake News e golpes virtuais
-- Disseminação de informações falsas;
-- Notícias e anúncios fraudulentos;
-- Falsas promoções e oportunidades;
-- Links maliciosos disfarçados de notícias.
-
-
-</td>
-</tr>
-</table>
-
----
-
-<table class="cols">
-<tr>
-<td width="50%">
-
-## Principais tipos de golpes
-- Phishing;
-- Falsas ofertas e promoções;
-- Golpes envolvendo Pix;
-- Perfis e páginas falsas;
-- Falsos comunicados institucionais.
-
-<br>
-
-</td>
-<td width="50%">
-
-
-## Estratégias utilizadas pelos criminosos
-- Engenharia social;
-- Manipulação emocional;
-- Sensacionalismo e urgência;
-- Uso da confiança e da desinformação.
-
-</td>
-</tr>
-</table>
-
-
----
-
-<img src="./assets/golpe-falsa-encomenda.jpeg" style="width:100%;object-fit:cover;height:700px;border-radius:12px;">
--->
+## Considerações
+
+Embora não tenha tido avaliação com a aplicação de algum tipo de questionário para mensurar o quão proveitoso a ação foi para a aquisição de conhecimentos sobre o assunto, considera-se que a ação conseguiu cumprir bem o seu papel, especialmente, na promoção dos seguintes pontos:
+
+- Capacidade de identificar informações potencialmente falsas ou enganosas
+- Compreensão da importância de verificar uma informação antes de compartilhá-la;
+- Reconhecimento de atitudes responsáveis no uso das redes sociais;
+- Capacidade de analisar as consequências das próprias decisões no ambiente digital;
+- Compreensão dos princípios básicos da Cidadania Digital.
 
 ---
 
@@ -1086,6 +853,7 @@ Se uma informação parece verdadeira, tem milhares de curtidas e foi compartilh
 
 <br>
 
+- <a href="./"> Documento de especificação: "AÇÃO DE EXTENSÃO: Cyber"</a>
 - <a href="./">Documento: "PROJETO DE CURRICULARIZAÇÃO DA EXTENSÃO
 “Bytes para Cidadania”"</a>
 - <a href="https://www.educamaisbrasil.com.br/educacao/dicas/o-que-sao-fake-news"> O QUE são fake news? Educa Mais Brasil, [S. l.], 2019. Dicas de Educação. Disponível em: https://www.educamaisbrasil.com.br/educacao/dicas/o-que-sao-fake-news. Acesso em: 16 set. 2026.</a>
@@ -1093,14 +861,60 @@ Se uma informação parece verdadeira, tem milhares de curtidas e foi compartilh
 - <a href="https://rm.coe.int/information-disorder-toward-an-interdisciplinary-framework-for-researc/1680762703"> WARDLE, Claire; DERAKHSHAN, Hossein. Information Disorder: Toward an interdisciplinary framework for research and policymaking. Strasbourg: Council of Europe, 2017. Disponível em: https://rm.coe.int/information-disorder-toward-an-interdisciplinary-framework-for-researc/1680762703. Acesso em: 20 set. 2026. </a>
 
 
---- 
 
-## Fontes
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('img[src$=".svg"]').forEach(img => {
+    let scale = 1, panX = 0, panY = 0, isDragging = false, startX, startY;
+    img.style.cursor = 'zoom-in';
+    img.style.transformOrigin = '0 0';
 
-<br>
+    img.addEventListener('wheel', e => {
+      e.preventDefault();
+      const rect = img.getBoundingClientRect();
+      const mouseX = (e.clientX - rect.left) / scale;
+      const mouseY = (e.clientY - rect.top) / scale;
 
-- <a href="https://www.estadao.com.br/estadao-verifica/drauzio-varella-remedio-diabetes-ia/"> MARSCHALL, Luciana. É falso que Drauzio Varella tenha indicado remédio que promete curar diabetes. Disponível em: <https://www.estadao.com.br/estadao-verifica/drauzio-varella-remedio-diabetes-ia/>. Acesso em: 3 nov.. 2026. </a>
-- <a href="https://cartilha.cert.br/">CERT.br. Cartilha de Segurança para Internet.</a>
-- <a href="#">BRASIL. Ministério da Justiça e Segurança Pública. Prevenção contra golpes na internet.</a>
-- <a href="#">POLÍCIA FEDERAL. Cartilhas de Segurança da Informação.</a>
-- <a href="#">GABINETE DE SEGURANÇA INSTITUCIONAL. Materiais Educativos em Cibersegurança.</a>
+      const prevScale = scale;
+      scale = Math.min(Math.max(1, scale + (e.deltaY < 0 ? 0.3 : -0.3)), 6);
+
+      if (scale === 1) {
+        panX = 0;
+        panY = 0;
+        img.style.cursor = 'zoom-in';
+      } else {
+        panX -= mouseX * (scale - prevScale);
+        panY -= mouseY * (scale - prevScale);
+        img.style.cursor = 'grab';
+      }
+      img.style.transform = `translate(${panX}px, ${panY}px) scale(${scale})`;
+    }, { passive: false });
+
+    img.addEventListener('mousedown', e => {
+      if (scale === 1) return;
+      isDragging = true;
+      startX = e.clientX - panX;
+      startY = e.clientY - panY;
+      img.style.cursor = 'grabbing';
+      e.preventDefault();
+    });
+
+    window.addEventListener('mousemove', e => {
+      if (!isDragging) return;
+      panX = e.clientX - startX;
+      panY = e.clientY - startY;
+      img.style.transform = `translate(${panX}px, ${panY}px) scale(${scale})`;
+    });
+
+    window.addEventListener('mouseup', () => {
+      if (isDragging) { isDragging = false; img.style.cursor = 'grab'; }
+    });
+
+    img.addEventListener('dblclick', () => {
+      scale = 1; panX = 0; panY = 0;
+      img.style.cursor = 'zoom-in';
+      img.style.transform = 'translate(0px, 0px) scale(1)';
+    });
+  });
+});
+</script>
