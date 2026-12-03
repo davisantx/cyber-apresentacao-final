@@ -546,12 +546,12 @@ A ideia central da nossa apresentação é promover o Letramento midiático info
 
 ## Proposta
 
-Um jogo interativo digital simples e didático onde os alunos avaliaram cada situação e tentariam, a partir dos conhecimentos em fake-news e desinformação, escolher a opção mais adequada no contexto do letramento midiático e informacional.
+Conteúdo informátivo sobre a problemática **(slides)** e um **jogo interativo digital** simples e didático onde os alunos avaliaram cada situação e tentariam, a partir dos conhecimentos em fake-news e desinformação, escolher a opção mais adequada no contexto do letramento midiático e informacional.
 
 ## Características
 
-- Estilo RPG
-- Separado em capítulos
+- Estilo RPG;
+- Separado em capítulos;
 - Cada capitúlo um enredo diferente;
 - Escolhas devem ser feitas ao longo da história com base nos conhecimentos obtidos e reforçados na ação.
 
@@ -616,6 +616,14 @@ Detalhes sobre o uso de IA:
   - Gemini 3.8 flash
   - Gemini 4 argon
 
+<br>
+
+<div style="display: flex; justify-content: center;">
+
+<img src="assets/agy-logo.png" style="margin: auto; height: 120px;">
+
+</div>
+
 </td>
 </tr>
 </table>
@@ -623,6 +631,43 @@ Detalhes sobre o uso de IA:
 ---
 
 <img src="assets/jogo-cyber.png"> </img>
+
+---
+
+## Tecnologias envolvidas
+
+<table class="cols">
+<tr>
+<td width="50%">
+
+- HTML, CSS, JavaScript
+- React 19
+- Vite 6
+- Custom engine (em JS Puro)
+- Web Storage API
+- Fullscreen API
+- MatchMedia API
+
+<br>
+
+De modo geral:
+
+- 100% Web e Client-side (**sem backend**)
+
+
+<br>
+
+</td>
+<td width="50%">
+
+<img src="assets/linguagens-proj.png"> </img>
+
+</td>
+</tr>
+</table>
+
+
+
 
 ---
 
