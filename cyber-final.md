@@ -608,11 +608,82 @@ Detalhes sobre o uso de IA:
 
 ---
 
+## CEJA Padre Luiz Gonzaga Xavier de Lima
+
+- Ação realizada na data: 04/11/2026.
+- Iniciou às 18:30 e terminou às 19:40.
+- Público atento
+- Realizaram 5 questões ao fim da apresentação, a pedido do próprio CEJA.
+- Extendemos um pouco o conteúdo do slide para que todos apresentassem. 
+- Slides + 1 capítulo do jogo.
+
+<br>
+
+Apresentaram:
+
+- Todos os membros da equipe.
+
+---
+
+## CEITEC Itapipoca
+
+- Ação realizada na data: 10/11/2026.
+- Iniciou às 07:45 e terminou às 8:30.
+- Turma do Oitavo ano do ensino fundamental.
+- Público atento e extremamemente partipativo.
+- Slides + 3 capítulos do jogo.
+
+<br>
+
+Apresentaram:
+
+- Davi Santos
+- Pedro Ryan
+- Lucas Vinicius
+
+---
+
+## Francisca de Moraes
+
+- Ação realizada na data: 10/11/2026.
+- Iniciou às 15:45 e terminou às 16:35.
+- Público desatento.
+- Marcado por interrupções.
+- Slides + 2 capítulos do jogo.
+
+<br>
+
+Apresentaram:
+
+- Davi Santos
+- Pedro Ryan
+- Lucas Vinicius
+
+---
+
+## EEM Anastácio Alves Braga
+
+- Ação realizada na data: 12/11/2026.
+- Iniciou às 13:40 e terminou às 14:20.
+- Turma de primeiro ano do ensino médio.
+- Público um pouco desatento ou desinteressado.
+- Slides + 2 capítulos do jogo.
+
+<br>
+
+Apresentaram:
+
+- Davi Santos
+- Pedro Antônio
+- Lucas Vinicius
+
+---
+
 <!-- _class: divider -->
 
 <div class="label">05 — Dificuldades e aprendizados</div>
 
-## O que observamos
+## O que observamos?
 
 <p style="max-width:52Ação na prática...0px;color:#A09EC0;margin-top:0.4em"></p>
 
